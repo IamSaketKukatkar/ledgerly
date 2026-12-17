@@ -1,0 +1,58 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ledgerly"
+version = "0.1.0"
+description = "Extract, validate and export Indian GST invoices: GSTIN checksums, tax arithmetic, duplicates."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "Saket Kukatkar" }]
+keywords = ["gst", "invoice", "extraction", "validation", "india", "accounting"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Framework :: FastAPI",
+    "Topic :: Office/Business :: Financial :: Accounting",
+]
+dependencies = [
+    "fastapi>=0.110",
+    "uvicorn>=0.27",
+    "pydantic>=2.6",
+    "pdfplumber>=0.11",
+    "pypdfium2>=4.20",
+    "openpyxl>=3.1",
+    "python-multipart>=0.0.9",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.5", "httpx>=0.27", "fpdf2>=2.7"]
+
+[project.scripts]
+ledgerly = "ledgerly.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/IamSaketKukatkar/ledgerly"
+
+[tool.setuptools.packages.find]
+include = ["ledgerly*"]
+
+[tool.setuptools.package-data]
+ledgerly = ["static/*", "data/samples/*", "data/holdout/*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF"]
+ignore = ["RUF001", "RUF002", "RUF003", "B008"]  # B008: FastAPI File() defaults
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = ["ignore::DeprecationWarning:fastapi.testclient", "ignore:Using `httpx`"]
