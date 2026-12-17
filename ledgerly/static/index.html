@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Ledgerly · GST invoice extraction</title>
+<script>(function(){try{var t=localStorage.getItem("ledgerly-theme");if(t==="light"||t==="dark"){document.documentElement.setAttribute("data-theme",t);}}catch(e){}})();</script>
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="cmdbar" role="banner">
+  <a class="brand" href="#/register" aria-label="Ledgerly, invoice register">
+    <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="3"/><path d="M7 8h10M7 12h10M7 16h6"/></svg>
+    <span>Ledgerly</span>
+  </a>
+  <nav class="views" aria-label="Views">
+    <a href="#/register" data-view="register">Register<kbd>1</kbd></a>
+    <a href="#/review" data-view="review">Review<kbd>2</kbd></a>
+    <a href="#/summary" data-view="summary">Monthly summary<kbd>3</kbd></a>
+  </nav>
+  <div class="cmd-search">
+    <label for="search" class="sr-only">Search invoices</label>
+    <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4 4"/></svg>
+    <input id="search" type="search" placeholder="Search vendor, GSTIN, invoice no." autocomplete="off" spellcheck="false">
+    <kbd>/</kbd>
+  </div>
+  <div class="cmd-actions">
+    <button type="button" class="btn btn-primary" id="btn-upload" title="Upload PDFs (U)">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 13V3M6 7l4-4 4 4M4 13v4h12v-4"/></svg>Upload
+    </button>
+    <input type="file" id="file-input" accept=".pdf,.txt,application/pdf,text/plain" multiple hidden>
+    <button type="button" class="btn" id="btn-paste" title="Paste invoice text (P)">Paste text</button>
+    <div class="menu" id="export-menu">
+      <button type="button" class="btn" id="btn-export" aria-haspopup="true" aria-expanded="false" aria-controls="export-list" title="Export (E)">
+        Export<svg viewBox="0 0 20 20" aria-hidden="true"><path d="m6 8 4 4 4-4"/></svg>
+      </button>
+      <div class="menu-list" id="export-list" role="menu" hidden>
+        <a role="menuitem" id="exp-xlsx" href="/api/export/ledgerly.xlsx" download>Workbook (.xlsx)<span>B2B, vendor, rate, ITC, checks</span></a>
+        <a role="menuitem" id="exp-b2b" href="/api/export/b2b.csv" download>GSTR B2B rows (.csv)<span>One row per invoice per rate</span></a>
+        <a role="menuitem" id="exp-sum" href="/api/export/summary.csv" download>Monthly summary (.csv)<span>Totals, by vendor, by rate, ITC</span></a>
+      </div>
+    </div>
+    <div class="theme" role="radiogroup" aria-label="Colour theme">
+      <button type="button" role="radio" data-theme-choice="light" aria-checked="false" title="Light theme">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="3.5"/><path d="M10 1.5v2M10 16.5v2M1.5 10h2M16.5 10h2M4 4l1.4 1.4M14.6 14.6 16 16M4 16l1.4-1.4M14.6 5.4 16 4"/></svg><span class="sr-only">Light</span>
+      </button>
+      <button type="button" role="radio" data-theme-choice="dark" aria-checked="false" title="Dark theme">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M16 12.5A6.5 6.5 0 0 1 7.5 4a6.5 6.5 0 1 0 8.5 8.5Z"/></svg><span class="sr-only">Dark</span>
+      </button>
+      <button type="button" role="radio" data-theme-choice="system" aria-checked="true" title="Follow system theme">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="3.5" width="15" height="10" rx="1"/><path d="M7 17h6M10 13.5V17"/></svg><span class="sr-only">System</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div id="banner" class="banner" role="alert" hidden></div>
+
+<main id="main" tabindex="-1">
+  <!-- Register -->
+  <section id="view-register" class="view" aria-labelledby="h-register">
+    <div class="toolbar">
+      <h1 id="h-register">Invoice register</h1>
+      <div class="filters" role="group" aria-label="Filter by status">
+        <button type="button" class="filter" data-filter="all" aria-pressed="true">All <span class="count" data-count="all">0</span></button>
+        <button type="button" class="filter" data-filter="fail" aria-pressed="false"><span class="dot dot-fail" aria-hidden="true"></span>Failed <span class="count" data-count="fail">0</span></button>
+        <button type="button" class="filter" data-filter="review" aria-pressed="false"><span class="dot dot-warn" aria-hidden="true"></span>Review <span class="count" data-count="review">0</span></button>
+        <button type="button" class="filter" data-filter="ok" aria-pressed="false"><span class="dot dot-ok" aria-hidden="true"></span>Passed <span class="count" data-count="ok">0</span></button>
+      </div>
+      <label class="select">
+        <span>Month</span>
+        <select id="reg-month"><option value="all">All months</option></select>
+      </label>
+    </div>
+    <div class="grid-wrap" id="register-wrap">
+      <table class="grid register" id="register" aria-describedby="register-help">
+        <thead>
+          <tr>
+            <th scope="col" class="c-status"><button type="button" data-sort="status">Status</button></th>
+            <th scope="col"><button type="button" data-sort="vendor_name">Vendor</button></th>
+            <th scope="col"><button type="button" data-sort="vendor_gstin">GSTIN</button></th>
+            <th scope="col"><button type="button" data-sort="invoice_number">Invoice no.</button></th>
+            <th scope="col"><button type="button" data-sort="invoice_date">Date</button></th>
+            <th scope="col" class="c-pos"><button type="button" data-sort="place_of_supply">POS</button></th>
+            <th scope="col" class="num"><button type="button" data-sort="taxable_value">Taxable</button></th>
+            <th scope="col" class="num"><button type="button" data-sort="cgst">CGST</button></th>
+            <th scope="col" class="num"><button type="button" data-sort="sgst">SGST</button></th>
+            <th scope="col" class="num"><button type="button" data-sort="igst">IGST</button></th>
+            <th scope="col" class="num"><button type="button" data-sort="total">Total</button></th>
+            <th scope="col" class="num c-conf"><button type="button" data-sort="confidence">Conf.</button></th>
+            <th scope="col">Issues</th>
+          </tr>
+        </thead>
+        <tbody id="register-body"></tbody>
+        <tfoot id="register-foot"></tfoot>
+      </table>
+      <p id="register-help" class="sr-only">Use the up and down arrow keys to move between invoices and Enter to open one for review.</p>
+    </div>
+    <div class="empty" id="register-empty" hidden>
+      <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="5" width="30" height="38" rx="2"/><path d="M15 14h18M15 20h18M15 26h12M15 34h8"/></svg>
+      <h2>No invoices yet</h2>
+      <p>Upload GST invoice PDFs (text-based, not scans) or paste invoice text. Everything is extracted and checked on this machine.</p>
+      <div class="empty-actions">
+        <button type="button" class="btn btn-primary" data-action="upload">Upload PDFs</button>
+        <button type="button" class="btn" data-action="paste">Paste text</button>
+      </div>
+      <p class="hint">Want to look around first? Restart with <code>python -m ledgerly serve --demo</code> to load 30 sample invoices.</p>
+    </div>
+    <div class="empty" id="register-nomatch" hidden>
+      <h2>No invoices match</h2>
+      <p>Nothing matches the current search, status filter and month.</p>
+      <button type="button" class="btn" data-action="clear-filters">Clear filters</button>
+    </div>
+  </section>
+
+  <!-- Review -->
+  <section id="view-review" class="view" aria-labelledby="h-review" hidden>
+    <div class="review-empty empty" id="review-empty" hidden>
+      <h2>Pick an invoice to review</h2>
+      <p>Open any row in the register. Invoices that failed a check come first.</p>
+      <a class="btn" href="#/register">Go to register</a>
+    </div>
+    <div class="review" id="review" hidden>
+      <div class="review-head">
+        <div class="rh-title">
+          <span class="status-badge" id="rv-status"></span>
+          <h1 id="h-review">Invoice</h1>
+          <span class="rh-file" id="rv-file"></span>
+        </div>
+        <div class="rh-actions">
+          <span class="rh-pos" id="rv-pos" aria-live="polite"></span>
+          <button type="button" class="btn btn-icon" id="rv-prev" title="Previous invoice (K)" aria-label="Previous invoice"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m12 5-5 5 5 5"/></svg></button>
+          <button type="button" class="btn btn-icon" id="rv-next" title="Next invoice (J)" aria-label="Next invoice"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m8 5 5 5-5 5"/></svg></button>
+          <button type="button" class="btn" id="rv-llm" title="Re-extract with the optional LLM">Re-extract with LLM</button>
+          <button type="button" class="btn btn-danger" id="rv-delete">Delete</button>
+          <button type="button" class="btn" id="rv-revert" disabled>Revert</button>
+          <button type="button" class="btn btn-primary" id="rv-save" disabled title="Save corrections (Ctrl+S)">Save &amp; re-check</button>
+        </div>
+      </div>
+      <div class="review-body">
+        <div class="pane preview-pane" aria-label="Invoice preview">
+          <div class="pane-bar">
+            <span>Preview</span>
+            <a id="rv-open" class="link" href="#" target="_blank" rel="noopener">Open PDF</a>
+          </div>
+          <div class="preview" id="preview">
+            <div class="page" id="preview-page">
+              <img id="preview-img" alt="">
+              <div class="boxes" id="preview-boxes" aria-hidden="true"></div>
+            </div>
+            <pre class="text-preview" id="preview-text" hidden></pre>
+          </div>
+        </div>
+        <div class="pane fields-pane">
+          <div class="checks" id="rv-checks" role="list" aria-label="Validation checks"></div>
+          <ul class="issues" id="rv-issues" aria-label="Problems found"></ul>
+          <form id="rv-form" autocomplete="off" novalidate>
+            <table class="grid fields" aria-labelledby="cap-fields">
+              <caption id="cap-fields">Extracted fields</caption>
+              <thead><tr><th scope="col">Field</th><th scope="col">Value</th><th scope="col" class="num">Conf.</th><th scope="col">Source</th></tr></thead>
+              <tbody id="rv-fields"></tbody>
+            </table>
+            <table class="grid items" aria-labelledby="cap-items">
+              <caption id="cap-items">Line items <button type="button" class="btn btn-xs" id="add-item">Add line</button></caption>
+              <thead><tr><th scope="col">Description</th><th scope="col">HSN/SAC</th><th scope="col" class="num">Qty</th><th scope="col" class="num">Rate</th><th scope="col" class="num">Amount</th><th scope="col" class="num">GST %</th><th scope="col"><span class="sr-only">Remove</span></th></tr></thead>
+              <tbody id="rv-items"></tbody>
+              <tfoot id="rv-items-foot"></tfoot>
+            </table>
+            <table class="grid taxes" aria-labelledby="cap-taxes">
+              <caption id="cap-taxes">Tax lines <button type="button" class="btn btn-xs" id="add-tax">Add tax</button></caption>
+              <thead><tr><th scope="col">Tax</th><th scope="col" class="num">Rate %</th><th scope="col" class="num">Amount</th><th scope="col"><span class="sr-only">Remove</span></th></tr></thead>
+              <tbody id="rv-taxes"></tbody>
+            </table>
+          </form>
+          <div class="notes" id="rv-notes"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Summary -->
+  <section id="view-summary" class="view" aria-labelledby="h-summary" hidden>
+    <div class="toolbar">
+      <h1 id="h-summary">Monthly summary</h1>
+      <label class="select">
+        <span>Month</span>
+        <select id="sum-month"></select>
+      </label>
+      <p class="toolbar-note">Duplicates are excluded. ITC is a simplified estimate, not tax advice.</p>
+    </div>
+    <div id="summary-body" class="summary" aria-live="polite"></div>
+  </section>
+</main>
+
+<footer class="statusbar" role="contentinfo">
+  <span id="sb-left">Loading…</span>
+  <span class="sb-keys" aria-hidden="true"><kbd>/</kbd> search <kbd>J</kbd><kbd>K</kbd> next/prev <kbd>U</kbd> upload <kbd>E</kbd> export <kbd>?</kbd> shortcuts</span>
+  <span id="sb-right"></span>
+</footer>
+
+<dialog id="paste-dialog" aria-labelledby="paste-title">
+  <form method="dialog" id="paste-form">
+    <h2 id="paste-title">Paste invoice text</h2>
+    <p class="muted">Copy the text out of an e-mail or a PDF viewer. Keep line breaks; columns separated by spaces are fine.</p>
+    <label for="paste-name">Name</label>
+    <input id="paste-name" type="text" placeholder="pasted-invoice.txt">
+    <label for="paste-text">Invoice text</label>
+    <textarea id="paste-text" rows="14" spellcheck="false" required></textarea>
+    <div class="dialog-actions">
+      <button type="button" class="btn" value="cancel" id="paste-cancel">Cancel</button>
+      <button type="submit" class="btn btn-primary" value="ok">Extract</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="keys-dialog" aria-labelledby="keys-title">
+  <h2 id="keys-title">Keyboard shortcuts</h2>
+  <dl class="keys">
+    <dt><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd></dt><dd>Register, review, monthly summary</dd>
+    <dt><kbd>/</kbd></dt><dd>Search invoices</dd>
+    <dt><kbd>↑</kbd> <kbd>↓</kbd></dt><dd>Move through the register</dd>
+    <dt><kbd>Enter</kbd></dt><dd>Open the selected invoice</dd>
+    <dt><kbd>J</kbd> <kbd>K</kbd></dt><dd>Next and previous invoice while reviewing</dd>
+    <dt><kbd>Ctrl</kbd> <kbd>S</kbd></dt><dd>Save corrections and re-run checks</dd>
+    <dt><kbd>Esc</kbd></dt><dd>Back to the register</dd>
+    <dt><kbd>U</kbd> / <kbd>P</kbd> / <kbd>E</kbd></dt><dd>Upload, paste text, export</dd>
+  </dl>
+  <form method="dialog"><button class="btn">Close</button></form>
+</dialog>
+
+<div class="dropzone" id="dropzone" hidden><div>Drop PDFs to extract</div></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="/static/app.js" defer></script>
+</body>
+</html>
