@@ -1,0 +1,1319 @@
+[
+  {
+    "file": "01_sahyadri_SPW-26-27-0388.pdf",
+    "layout": "classic",
+    "vendor_name": "Sahyadri Paper & Print Works",
+    "vendor_gstin": "27ZZAFS4821K1Z0",
+    "buyer_name": "Tamarind Loop Design Studio LLP",
+    "buyer_gstin": "27ZZTFT9034G1ZI",
+    "invoice_number": "SPW/26-27/0388",
+    "invoice_date": "2026-10-03",
+    "place_of_supply": "27",
+    "hsn_codes": [
+      "4817",
+      "4820",
+      "4911"
+    ],
+    "line_items": [
+      {
+        "description": "Sketchbooks A3 spiral",
+        "hsn": "4820",
+        "quantity": 17,
+        "rate": 185.0,
+        "amount": 3145.0
+      },
+      {
+        "description": "Visiting cards matt finish",
+        "hsn": "4911",
+        "quantity": 1898,
+        "rate": 1.1,
+        "amount": 2087.8
+      },
+      {
+        "description": "Kraft envelopes 9x12 in",
+        "hsn": "4817",
+        "quantity": 220,
+        "rate": 6.5,
+        "amount": 1430.0
+      }
+    ],
+    "taxable_value": 6662.8,
+    "cgst_amount": 395.23,
+    "cgst_rates": [
+      2.5,
+      9.0
+    ],
+    "sgst_amount": 395.23,
+    "sgst_rates": [
+      2.5,
+      9.0
+    ],
+    "igst_amount": 0.0,
+    "igst_rates": [],
+    "round_off": -0.26,
+    "total": 7453.0,
+    "errors": [],
+    "expected_issues": []
+  },
+  {
+    "file": "02_deccan_DCH-INV-10233.pdf",
+    "layout": "services",
+    "vendor_name": "Deccan Cloudline Hosting Pvt Ltd",
+    "vendor_gstin": "29ZZBCD7315Q1Z1",
+    "buyer_name": "Tamarind Loop Design Studio LLP",
+    "buyer_gstin": "27ZZTFT9034G1ZI",
+    "invoice_number": "DCH-INV-10233",
+    "invoice_date": "2026-10-05",
+    "place_of_supply": "27",
+    "hsn_codes": [
+      "998315"
+    ],
+    "line_items": [
+      {
+        "description": "SSL certificate renewal (1 year)",
+        "hsn": "998315",
+        "quantity": 9,
+        "rate": 2999.0,
+        "amount": 26991.0
+      }
+    ],
+    "taxable_value": 26991.0,
+    "cgst_amount": 0.0,
+    "cgst_rates": [],
+    "sgst_amount": 0.0,
+    "sgst_rates": [],
+    "igst_amount": 4858.38,
+    "igst_rates": [
+      18.0
+    ],
+    "round_off": 0.0,
+    "total": 31849.38,
+    "errors": [],
+    "expected_issues": []
+  },
+  {
+    "file": "03_konkan_KCL-2026-118.pdf",
+    "layout": "compact",
+    "vendor_name": "Konkan Coastal Logistics",
+    "vendor_gstin": "27ZZCFK2290M1ZZ",
+    "buyer_name": "Tamarind Loop Design Studio LLP",
+    "buyer_gstin": "27ZZTFT9034G1ZI",
+    "invoice_number": "KCL/2026/118",
+    "invoice_date": "2026-10-07",
+    "place_of_supply": "27",
+    "hsn_codes": [
+      "996812"
+    ],
+    "line_items": [
+      {
+        "description": "Sample box pickup and drop",
+        "hsn": "996812",
+        "quantity": 4,
+        "rate": 650.0,
+        "amount": 2600.0
+      },
+      {
+        "description": "Courier Pune to Mumbai parcels",
+        "hsn": "996812",
+        "quantity": 22,
+        "rate": 160.0,
+        "amount": 3520.0
+      }
+    ],
+    "taxable_value": 6120.0,
+    "cgst_amount": 550.8,
+    "cgst_rates": [
+      9.0
+    ],
+    "sgst_amount": 550.8,
+    "sgst_rates": [
+      9.0
+    ],
+    "igst_amount": 0.0,
+    "igst_rates": [],
+    "round_off": 0.4,
+    "total": 7222.0,
+    "errors": [],
+    "expected_issues": []
+  },
+  {
+    "file": "04_indrayani_IOS-26-27-0087.pdf",
+    "layout": "split",
+    "vendor_name": "Indrayani Office Supplies",
+    "vendor_gstin": "27ZZDPI6408R1Z5",
+    "buyer_name": "Tamarind Loop Design Studio LLP",
+    "buyer_gstin": "27ZZTFT9034G1ZI",
+    "invoice_number": "IOS/26-27/0087",
+    "invoice_date": "2026-10-09",
+    "place_of_supply": "27",
+    "hsn_codes": [
+      "4820",
+      "9401"
+    ],
+    "line_items": [
+      {
+        "description": "Recycled notepads A5",
+        "hsn": "4820",
+        "quantity": 35,
+        "rate": 45.0,
+        "amount": 1575.0
+      },
+      {
+        "description": "Ergonomic mesh chair",
+        "hsn": "9401",
+        "quantity": 1,
+        "rate": 6450.0,
+        "amount": 6450.0
+      }
+    ],
+    "taxable_value": 8025.0,
+    "cgst_amount": 619.88,
+    "cgst_rates": [
+      2.5,
+      9.0
+    ],
+    "sgst_amount": 619.88,
+    "sgst_rates": [
+      2.5,
+      9.0
+    ],
+    "igst_amount": 0.0,
+    "igst_rates": [],
+    "round_off": 0.0,
+    "total": 9264.76,
+    "errors": [],
+    "expected_issues": []
+  },
+  {
+    "file": "05_godavari_GE-0981-26-27.pdf",
+    "layout": "hsn_summary",
+    "vendor_name": "Godavari Electricals",
+    "vendor_gstin": "27ZZMFG7721E1Z8",
+    "buyer_name": "Tamarind Loop Design Studio LLP",
+    "buyer_gstin": "27ZZTFT9034G1ZI",
+    "invoice_number": "GE/0981/26-27",
+    "invoice_date": "2026-10-12",
+    "place_of_supply": "27",
+    "hsn_codes": [
+      "8536",
+      "8544"
+    ],
+    "line_items": [
+      {
+        "description": "MCB 32A double pole",
+        "hsn": "8536",
+        "quantity": 7,
+        "rate": 415.0,
+        "amount": 2905.0
+      },
+      {
+        "description": "Modular switch 6A",
+        "hsn": "8536",
+        "quantity": 52,
+        "rate": 68.0,
+        "amount": 3536.0
+      },
+      {
+        "description": "Copper wire 1.5 sq mm 90 m",
+        "hsn": "8544",
+        "quantity": 3,
+        "rate": 1640.0,
+        "amount": 4920.0
+      }
+    ],
+    "taxable_value": 11361.0,
+    "cgst_amount": 1022.49,
+    "cgst_rates": [
+      9.0
+    ],
+    "sgst_amount": 1022.49,
+    "sgst_rates": [
+      9.0
+    ],
+    "igst_amount": 0.0,
+    "igst_rates": [],
+    "round_off": 0.02,
+    "total": 13406.0,
+    "errors": [],
+    "expected_issues": []
+  },
+  {
+    "file": "06_narmada_NTS-0923.pdf",
+    "layout": "classic",
+    "vendor_name": "Narmada Tile & Stone Traders",
+    "vendor_gstin": "24ZZEFN5173D1ZM",
+    "buyer_name": "Tamarind Loop Design Studio LLP",
+    "buyer_gstin": "27ZZTFT9034G1ZI",
+    "invoice_number": "NTS-0923",
+    "invoice_date": "2026-10-14",
+    "place_of_supply": "27",
+    "hsn_codes": [
+      "6907"
+    ],
+    "line_items": [
+      {
+        "description": "Vitrified tiles 600x600 mm",
+        "hsn": "6907",
+        "quantity": 28,
+        "rate": 1180.0,
+        "amount": 33040.0
+      }
+    ],
+    "taxable_value": 33040.0,
+    "cgst_amount": 0.0,
+    "cgst_rates": [],
+    "sgst_amount": 0.0,
+    "sgst_rates": [],
+    "igst_amount": 5947.2,
+    "igst_rates": [
+      18.0
+    ],
+    "round_off": -0.2,
+    "total": 38987.0,
+    "errors": [
+      "bad_vendor_gstin"
+    ],
+    "expected_issues": [
+      "vendor_gstin"
+    ]
+  },
+  {
+    "file": "07_gulmohar_GDC-2026-1007.pdf",
+    "layout": "services",
+    "vendor_name": "Gulmohar Desk Coworking LLP",
+    "vendor_gstin": "27ZZJFG1956T1ZF",
+    "buyer_name": "Tamarind Loop Design Studio LLP",
+    "buyer_gstin": "27ZZTFT9034G1ZI",
+    "invoice_number": "GDC-2026-1007",
+    "invoice_date": "2026-10-15",
+    "place_of_supply": "27",
+    "hsn_codes": [
+      "997212"
+    ],
+    "line_items": [
+      {
+        "description": "Dedicated desks x 4",
+        "hsn": "997212",
+        "quantity": null,
+        "rate": null,
+        "amount": 34000.0
+      }
+    ],
+    "taxable_value": 34000.0,
+    "cgst_amount": 3060.0,
+    "cgst_rates": [
+      9.0
+    ],
+    "sgst_amount": 3060.0,
+    "sgst_rates": [
+      9.0
+    ],
+    "igst_amount": 0.0,
+    "igst_rates": [],
+    "round_off": 0.0,
+    "total": 40120.0,
+    "errors": [],
+    "expected_issues": []
+  },
+  {
+    "file": "08_malabar_MSP-26-27-442.pdf",
+    "layout": "hsn_summary",
+    "vendor_name": "Malabar Spice Pantry",
+    "vendor_gstin": "32ZZLFM2638W1ZD",
+    "buyer_name": "Tamarind Loop Design Studio LLP",
+    "buyer_gstin": "27ZZTFT9034G1ZI",
+    "invoice_number": "MSP/26-27/442",
+    "invoice_date": "2026-10-20",
+    "place_of_supply": "27",
+    "hsn_codes": [
+      "0901",
+      "0904",
+      "0908"
+    ],
+    "line_items": [
+      {
+        "description": "Filter coffee powder 1 kg",
+        "hsn": "0901",
+        "quantity": 2,
+        "rate": 690.0,
+        "amount": 1380.0
+      },
+      {
+        "description": "Black pepper whole 1 kg",
+        "hsn": "0904",
+        "quantity": 3,
+        "rate": 780.0,
+        "amount": 2340.0
+      },
+      {
+        "description": "Green cardamom 500 g",
+        "hsn": "0908",
+        "quantity": 3,
+        "rate": 1450.0,
+        "amount": 4350.0
+      }
+    ],
+    "taxable_value": 8070.0,
+    "cgst_amount": 0.0,
+    "cgst_rates": [],
+    "sgst_amount": 0.0,
+    "sgst_rates": [],
+    "igst_amount": 403.5,
+    "igst_rates": [
+      5.0
+    ],
+    "round_off": 0.5,
+    "total": 8474.0,
+    "errors": [],
+    "expected_issues": []
+  },
+  {
+    "file": "09_bluejay_BJ-1104.pdf",
+    "layout": "split",
+    "vendor_name": "Bluejay Studio Lighting Co",
+    "vendor_gstin": "07ZZGFB3047H1ZK",
+    "buyer_name": "Tamarind Loop Design Studio LLP",
+    "buyer_gstin": "27ZZTFT9034G1ZI",
+    "invoice_number": "BJ/1104",
+    "invoice_date": "2026-10-23",
+    "place_of_supply": "27",
+    "hsn_codes": [
+      "9405"
+    ],
+    "line_items": [
+      {
+        "description": "Track spotlight 12W",
+        "hsn": "9405",
+        "quantity": 8,
+        "rate": 1380.0,
+        "amount": 11040.0
+      }
+    ],
+    "taxable_value": 11040.0,
+    "cgst_amount": 0.0,
+    "cgst_rates": [],
+    "sgst_amount": 0.0,
+    "sgst_rates": [],
+    "igst_amount": 1987.2,
+    "igst_rates": [
+      18.0
+    ],
+    "round_off": 0.0,
+    "total": 14027.2,
+    "errors": [
+      "wrong_total"
+    ],
+    "expected_issues": [
+      "total"
+    ]
+  },
+  {
+    "file": "10_chettinad_CHC-26-27-031.pdf",
+    "layout": "compact",
+    "vendor_name": "Chettinad Handloom Collective",
+    "vendor_gstin": "33ZZHFC8812L1Z7",
+    "buyer_name": "Tamarind Loop Design Studio LLP",
+    "buyer_gstin": "27ZZTFT9034G1ZI",
+    "invoice_number": "CHC/26-27/031",
+    "invoice_date": "2026-10-28",
+    "place_of_supply": "27",
+    "hsn_codes": [
+      "6304"
+    ],
+    "line_items": [
+      {
+        "description": "Cushion covers 16x16 in",
+        "hsn": "6304",
+        "quantity": 38,
+        "rate": 240.0,
+        "amount": 9120.0
+      }
+    ],
+    "taxable_value": 9120.0,
+    "cgst_amount": 0.0,
+    "cgst_rates": [],
+    "sgst_amount": 0.0,
+    "sgst_rates": [],
+    "igst_amount": 456.0,
+    "igst_rates": [
+      5.0
+    ],
+    "round_off": 0.0,
+    "total": 9576.0,
+    "errors": [],
+    "expected_issues": []
+  },
+  {
+    "file": "11_sahyadri_SPW-26-27-0412.pdf",
+    "layout": "classic",
+    "vendor_name": "Sahyadri Paper & Print Works",
+    "vendor_gstin": "27ZZAFS4821K1Z0",
+    "buyer_name": "Tamarind Loop Design Studio LLP",
+    "buyer_gstin": "27ZZTFT9034G1ZI",
+    "invoice_number": "SPW/26-27/0412",
+    "invoice_date": "2026-11-02",
+    "place_of_supply": "27",
+    "hsn_codes": [
+      "4817",
+      "4911"
+    ],
+    "line_items": [
+      {
+        "description": "Visiting cards matt finish",
+        "hsn": "4911",
+        "quantity": 1668,
+        "rate": 1.1,
+        "amount": 1834.8
+      },
+      {
+        "description": "Kraft envelopes 9x12 in",
+        "hsn": "4817",
+        "quantity": 285,
+        "rate": 6.5,
+        "amount": 1852.5
+      },
+      {
+        "description": "Letterheads A4 100 GSM",
+        "hsn": "4911",
+        "quantity": 850,
+        "rate": 4.2,
+        "amount": 3570.0
+      }
+    ],
+    "taxable_value": 7757.3,
+    "cgst_amount": 698.16,
+    "cgst_rates": [
+      9.0
+    ],
+    "sgst_amount": 698.16,
+    "sgst_rates": [
+      9.0
+    ],
+    "igst_amount": 0.0,
+    "igst_rates": [],
+    "round_off": 0.38,
+    "total": 9154.0,
+    "errors": [
+      "line_sum"
+    ],
+    "expected_issues": [
+      "line_sum"
+    ]
+  },
+  {
+    "file": "12_deccan_DCH-INV-10391.pdf",
+    "layout": "services",
+    "vendor_name": "Deccan Cloudline Hosting Pvt Ltd",
+    "vendor_gstin": "29ZZBCD7315Q1Z1",
+    "buyer_name": "Tamarind Loop Design Studio LLP",
+    "buyer_gstin": "27ZZTFT9034G1ZI",
+    "invoice_number": "DCH-INV-10391",
+    "invoice_date": "2026-11-05",
+    "place_of_supply": "27",
+    "hsn_codes": [
+      "998315"
+    ],
+    "line_items": [
+      {
+        "description": "SSL certificate renewal (1 year)",
+        "hsn": "998315",
+        "quantity": 10,
+        "rate": 2999.0,
+        "amount": 29990.0
+      },
+      {
+        "description": "Managed backup 500 GB",
+        "hsn": "998315",
+        "quantity": 7,
+        "rate": 1250.0,
+        "amount": 8750.0
+      }
+    ],
+    "taxable_value": 38740.0,
+    "cgst_amount": 0.0,
+    "cgst_rates": [],
+    "sgst_amount": 0.0,
+    "sgst_rates": [],
+    "igst_amount": 6973.2,
+    "igst_rates": [
+      18.0
+    ],
+    "round_off": 0.0,
+    "total": 45713.2,
+    "errors": [],
+    "expected_issues": []
+  },
+  {
+    "file": "13_pinecrest_PSL-INV-2311.pdf",
+    "layout": "services",
+    "vendor_name": "Pinecrest Software Labs Pvt Ltd",
+    "vendor_gstin": "36ZZKCP4470B1ZE",
+    "buyer_name": "Tamarind Loop Design Studio LLP",
+    "buyer_gstin": "27ZZTFT9034G1ZI",
+    "invoice_number": "PSL/INV/2311",
+    "invoice_date": "2026-11-06",
+    "place_of_supply": "27",
+    "hsn_codes": [
+      "998314"
+    ],
+    "line_items": [
+      {
+        "description": "Implementation support hours",
+        "hsn": "998314",
+        "quantity": 4,
+        "rate": 2200.0,
+        "amount": 8800.0
+      }
+    ],
+    "taxable_value": 8800.0,
+    "cgst_amount": 0.0,
+    "cgst_rates": [],
+    "sgst_amount": 0.0,
+    "sgst_rates": [],
+    "igst_amount": 1584.0,
+    "igst_rates": [
+      18.0
+    ],
+    "round_off": 0.0,
+    "total": 10384.0,
+    "errors": [],
+    "expected_issues": []
+  },
+  {
+    "file": "14_konkan_KCL-2026-131.pdf",
+    "layout": "compact",
+    "vendor_name": "Konkan Coastal Logistics",
+    "vendor_gstin": "27ZZCFK2290M1ZZ",
+    "buyer_name": "Tamarind Loop Design Studio LLP",
+    "buyer_gstin": "27ZZTFT9034G1ZI",
+    "invoice_number": "KCL/2026/131",
+    "invoice_date": "2026-11-09",
+    "place_of_supply": "27",
+    "hsn_codes": [
+      "996812"
+    ],
+    "line_items": [
+      {
+        "description": "Sample box pickup and drop",
+        "hsn": "996812",
+        "quantity": 4,
+        "rate": 650.0,
+        "amount": 2600.0
+      },
+      {
+        "description": "Express document delivery",
+        "hsn": "996812",
+        "quantity": 5,
+        "rate": 95.0,
+        "amount": 475.0
+      }
+    ],
+    "taxable_value": 3075.0,
+    "cgst_amount": 276.75,
+    "cgst_rates": [
+      9.0
+    ],
+    "sgst_amount": 276.75,
+    "sgst_rates": [
+      9.0
+    ],
+    "igst_amount": 0.0,
+    "igst_rates": [],
+    "round_off": 0.5,
+    "total": 3629.0,
+    "errors": [],
+    "expected_issues": []
+  },
+  {
+    "file": "15_indrayani_IOS-26-27-0102.pdf",
+    "layout": "split",
+    "vendor_name": "Indrayani Office Supplies",
+    "vendor_gstin": "27ZZDPI6408R1Z5",
+    "buyer_name": "Tamarind Loop Design Studio LLP",
+    "buyer_gstin": "27ZZTFT9034G1ZI",
+    "invoice_number": "IOS/26-27/0102",
+    "invoice_date": "2026-11-11",
+    "place_of_supply": "27",
+    "hsn_codes": [
+      "4820",
+      "9608"
+    ],
+    "line_items": [
+      {
+        "description": "Whiteboard markers (box of 10)",
+        "hsn": "9608",
+        "quantity": 6,
+        "rate": 320.0,
+        "amount": 1920.0
+      },
+      {
+        "description": "Recycled notepads A5",
+        "hsn": "4820",
+        "quantity": 27,
+        "rate": 45.0,
+        "amount": 1215.0
+      }
+    ],
+    "taxable_value": 3135.0,
+    "cgst_amount": 293.18,
+    "cgst_rates": [
+      2.5,
+      9.0
+    ],
+    "sgst_amount": 203.18,
+    "sgst_rates": [
+      2.5,
+      9.0
+    ],
+    "igst_amount": 0.0,
+    "igst_rates": [],
+    "round_off": 0.0,
+    "total": 3631.36,
+    "errors": [
+      "wrong_tax"
+    ],
+    "expected_issues": [
+      "tax_amount"
+    ]
+  },
+  {
+    "file": "16_gulmohar_GDC-2026-1107.pdf",
+    "layout": "services",
+    "vendor_name": "Gulmohar Desk Coworking LLP",
+    "vendor_gstin": "27ZZJFG1956T1ZF",
+    "buyer_name": "Tamarind Loop Design Studio LLP",
+    "buyer_gstin": "27ZZTFT9034G1ZI",
+    "invoice_number": "GDC-2026-1107",
+    "invoice_date": "2026-11-14",
+    "place_of_supply": "27",
+    "hsn_codes": [
+      "997212"
+    ],
+    "line_items": [
+      {
+        "description": "Dedicated desks x 4",
+        "hsn": "997212",
+        "quantity": null,
+        "rate": null,
+        "amount": 34000.0
+      },
+      {
+        "description": "Meeting room hours",
+        "hsn": "997212",
+        "quantity": 7,
+        "rate": 750.0,
+        "amount": 5250.0
+      }
+    ],
+    "taxable_value": 39250.0,
+    "cgst_amount": 3532.5,
+    "cgst_rates": [
+      9.0
+    ],
+    "sgst_amount": 3532.5,
+    "sgst_rates": [
+      9.0
+    ],
+    "igst_amount": 0.0,
+    "igst_rates": [],
+    "round_off": 0.0,
+    "total": 46315.0,
+    "errors": [],
+    "expected_issues": []
+  },
+  {
+    "file": "17_kaveri_KCB-2611-014.pdf",
+    "layout": "hsn_summary",
+    "vendor_name": "Kaveri Crest Business Suites",
+    "vendor_gstin": "29ZZPCK6052N1ZM",
+    "buyer_name": "Tamarind Loop Design Studio LLP",
+    "buyer_gstin": "27ZZTFT9034G1ZI",
+    "invoice_number": "KCB/2611/014",
+    "invoice_date": "2026-11-16",
+    "place_of_supply": "29",
+    "hsn_codes": [
+      "996311",
+      "997212"
+    ],
+    "line_items": [
+      {
+        "description": "Deluxe room per night",
+        "hsn": "996311",
+        "quantity": 3,
+        "rate": 4200.0,
+        "amount": 12600.0
+      },
+      {
+        "description": "Conference hall half day",
+        "hsn": "997212",
+        "quantity": 1,
+        "rate": 9500.0,
+        "amount": 9500.0
+      }
+    ],
+    "taxable_value": 22100.0,
+    "cgst_amount": 1170.0,
+    "cgst_rates": [
+      2.5,
+      9.0
+    ],
+    "sgst_amount": 1170.0,
+    "sgst_rates": [
+      2.5,
+      9.0
+    ],
+    "igst_amount": 0.0,
+    "igst_rates": [],
+    "round_off": 0.0,
+    "total": 24440.0,
+    "errors": [
+      "pos_mismatch"
+    ],
+    "expected_issues": [
+      "place_of_supply"
+    ]
+  },
+  {
+    "file": "18_godavari_GE-1043-26-27.pdf",
+    "layout": "hsn_summary",
+    "vendor_name": "Godavari Electricals",
+    "vendor_gstin": "27ZZMFG7721E1Z8",
+    "buyer_name": "Tamarind Loop Design Studio LLP",
+    "buyer_gstin": "27ZZTFT9034G1ZI",
+    "invoice_number": "GE/1043/26-27",
+    "invoice_date": "2026-11-18",
+    "place_of_supply": "27",
+    "hsn_codes": [
+      "8536"
+    ],
+    "line_items": [
+      {
+        "description": "MCB 32A double pole",
+        "hsn": "8536",
+        "quantity": 3,
+        "rate": 415.0,
+        "amount": 1245.0
+      },
+      {
+        "description": "Modular switch 6A",
+        "hsn": "8536",
+        "quantity": 30,
+        "rate": 68.0,
+        "amount": 2040.0
+      }
+    ],
+    "taxable_value": 3285.0,
+    "cgst_amount": 295.65,
+    "cgst_rates": [
+      9.0
+    ],
+    "sgst_amount": 295.65,
+    "sgst_rates": [
+      9.0
+    ],
+    "igst_amount": 0.0,
+    "igst_rates": [],
+    "round_off": -0.3,
+    "total": 3876.0,
+    "errors": [],
+    "expected_issues": []
+  },
+  {
+    "file": "19_saffronfield_SFW-26-0067.pdf",
+    "layout": "classic",
+    "vendor_name": "Saffronfield Furniture Works",
+    "vendor_gstin": "08ZZNFS3385P1Z4",
+    "buyer_name": "Tamarind Loop Design Studio LLP",
+    "buyer_gstin": "27ZZTFT9034G1ZI",
+    "invoice_number": "SFW-26-0067",
+    "invoice_date": "2026-11-20",
+    "place_of_supply": "27",
+    "hsn_codes": [
+      "9403"
+    ],
+    "line_items": [
+      {
+        "description": "Open bookshelf 5 tier",
+        "hsn": "9403",
+        "quantity": 1,
+        "rate": 9200.0,
+        "amount": 9200.0
+      }
+    ],
+    "taxable_value": 9200.0,
+    "cgst_amount": 828.0,
+    "cgst_rates": [
+      9.0
+    ],
+    "sgst_amount": 828.0,
+    "sgst_rates": [
+      9.0
+    ],
+    "igst_amount": 0.0,
+    "igst_rates": [],
+    "round_off": 0.0,
+    "total": 10856.0,
+    "errors": [
+      "wrong_tax_type"
+    ],
+    "expected_issues": [
+      "tax_type"
+    ]
+  },
+  {
+    "file": "20_malabar_MSP-26-27-479.pdf",
+    "layout": "hsn_summary",
+    "vendor_name": "Malabar Spice Pantry",
+    "vendor_gstin": "32ZZLFM2638W1ZD",
+    "buyer_name": "Tamarind Loop Design Studio LLP",
+    "buyer_gstin": "27ZZTFT9034G1ZI",
+    "invoice_number": "MSP/26-27/479",
+    "invoice_date": "2026-11-24",
+    "place_of_supply": "27",
+    "hsn_codes": [
+      "0901",
+      "0904"
+    ],
+    "line_items": [
+      {
+        "description": "Filter coffee powder 1 kg",
+        "hsn": "0901",
+        "quantity": 4,
+        "rate": 690.0,
+        "amount": 2760.0
+      },
+      {
+        "description": "Black pepper whole 1 kg",
+        "hsn": "0904",
+        "quantity": 2,
+        "rate": 780.0,
+        "amount": 1560.0
+      }
+    ],
+    "taxable_value": 4320.0,
+    "cgst_amount": 0.0,
+    "cgst_rates": [],
+    "sgst_amount": 0.0,
+    "sgst_rates": [],
+    "igst_amount": 216.0,
+    "igst_rates": [
+      5.0
+    ],
+    "round_off": 0.0,
+    "total": 4536.0,
+    "errors": [],
+    "expected_issues": []
+  },
+  {
+    "file": "21_chettinad_CHC-26-27-038.pdf",
+    "layout": "compact",
+    "vendor_name": "Chettinad Handloom Collective",
+    "vendor_gstin": "33ZZHFC8812L1Z7",
+    "buyer_name": "Tamarind Loop Design Studio LLP",
+    "buyer_gstin": "27ZZTF9034G1ZI",
+    "invoice_number": "CHC/26-27/038",
+    "invoice_date": "2026-11-25",
+    "place_of_supply": "27",
+    "hsn_codes": [
+      "5208",
+      "6304"
+    ],
+    "line_items": [
+      {
+        "description": "Cushion covers 16x16 in",
+        "hsn": "6304",
+        "quantity": 15,
+        "rate": 240.0,
+        "amount": 3600.0
+      },
+      {
+        "description": "Handloom cotton fabric",
+        "hsn": "5208",
+        "quantity": 77,
+        "rate": 310.0,
+        "amount": 23870.0
+      }
+    ],
+    "taxable_value": 27470.0,
+    "cgst_amount": 0.0,
+    "cgst_rates": [],
+    "sgst_amount": 0.0,
+    "sgst_rates": [],
+    "igst_amount": 1373.5,
+    "igst_rates": [
+      5.0
+    ],
+    "round_off": 0.5,
+    "total": 28844.0,
+    "errors": [
+      "bad_buyer_gstin"
+    ],
+    "expected_issues": [
+      "buyer_gstin"
+    ]
+  },
+  {
+    "file": "22_narmada_NTS-0961.pdf",
+    "layout": "classic",
+    "vendor_name": "Narmada Tile & Stone Traders",
+    "vendor_gstin": "24ZZEFN5173D1ZF",
+    "buyer_name": "Tamarind Loop Design Studio LLP",
+    "buyer_gstin": "27ZZTFT9034G1ZI",
+    "invoice_number": "NTS-0961",
+    "invoice_date": "2026-11-27",
+    "place_of_supply": "27",
+    "hsn_codes": [
+      "3214"
+    ],
+    "line_items": [
+      {
+        "description": "Tile adhesive 20 kg",
+        "hsn": "3214",
+        "quantity": 6,
+        "rate": 465.0,
+        "amount": 2790.0
+      }
+    ],
+    "taxable_value": 2790.0,
+    "cgst_amount": 0.0,
+    "cgst_rates": [],
+    "sgst_amount": 0.0,
+    "sgst_rates": [],
+    "igst_amount": 502.2,
+    "igst_rates": [
+      18.0
+    ],
+    "round_off": -0.2,
+    "total": 3292.0,
+    "errors": [],
+    "expected_issues": []
+  },
+  {
+    "file": "23_bluejay_BJ-1131.pdf",
+    "layout": "split",
+    "vendor_name": "Bluejay Studio Lighting Co",
+    "vendor_gstin": "07ZZGFB3047H1ZK",
+    "buyer_name": "Tamarind Loop Design Studio LLP",
+    "buyer_gstin": "27ZZTFT9034G1ZI",
+    "invoice_number": "BJ/1131",
+    "invoice_date": "2026-11-30",
+    "place_of_supply": "27",
+    "hsn_codes": [
+      "9405"
+    ],
+    "line_items": [
+      {
+        "description": "Track spotlight 12W",
+        "hsn": "9405",
+        "quantity": 4,
+        "rate": 1380.0,
+        "amount": 5520.0
+      }
+    ],
+    "taxable_value": 5520.0,
+    "cgst_amount": 0.0,
+    "cgst_rates": [],
+    "sgst_amount": 0.0,
+    "sgst_rates": [],
+    "igst_amount": 993.6,
+    "igst_rates": [
+      18.0
+    ],
+    "round_off": 0.0,
+    "total": 6513.6,
+    "errors": [],
+    "expected_issues": []
+  },
+  {
+    "file": "24_deccan_DCH-INV-10547.pdf",
+    "layout": "services",
+    "vendor_name": "Deccan Cloudline Hosting Pvt Ltd",
+    "vendor_gstin": "29ZZBCD7315Q1Z1",
+    "buyer_name": "Tamarind Loop Design Studio LLP",
+    "buyer_gstin": "27ZZTFT9034G1ZI",
+    "invoice_number": "DCH-INV-10547",
+    "invoice_date": "2026-12-04",
+    "place_of_supply": "27",
+    "hsn_codes": [
+      "998315"
+    ],
+    "line_items": [
+      {
+        "description": "SSL certificate renewal (1 year)",
+        "hsn": "998315",
+        "quantity": 4,
+        "rate": 2999.0,
+        "amount": 11996.0
+      }
+    ],
+    "taxable_value": 11996.0,
+    "cgst_amount": 0.0,
+    "cgst_rates": [],
+    "sgst_amount": 0.0,
+    "sgst_rates": [],
+    "igst_amount": 2159.28,
+    "igst_rates": [
+      18.0
+    ],
+    "round_off": 0.0,
+    "total": 14155.28,
+    "errors": [],
+    "expected_issues": []
+  },
+  {
+    "file": "25_sahyadri_SPW-26-27-0447.pdf",
+    "layout": "classic",
+    "vendor_name": "Sahyadri Paper & Print Works",
+    "vendor_gstin": "27ZZAFS4821K1Z0",
+    "buyer_name": "Tamarind Loop Design Studio LLP",
+    "buyer_gstin": "27ZZTFT9034G1ZI",
+    "invoice_number": "SPW/26-27/0447",
+    "invoice_date": "2026-12-05",
+    "place_of_supply": "27",
+    "hsn_codes": [
+      "4911"
+    ],
+    "line_items": [
+      {
+        "description": "Letterheads A4 100 GSM",
+        "hsn": "4911",
+        "quantity": 539,
+        "rate": 4.2,
+        "amount": 2263.8
+      }
+    ],
+    "taxable_value": 2263.8,
+    "cgst_amount": 203.74,
+    "cgst_rates": [
+      9.0
+    ],
+    "sgst_amount": 203.74,
+    "sgst_rates": [
+      9.0
+    ],
+    "igst_amount": 0.0,
+    "igst_rates": [],
+    "round_off": -0.28,
+    "total": 2671.0,
+    "errors": [],
+    "expected_issues": []
+  },
+  {
+    "file": "26_konkan_KCL-2026-144.pdf",
+    "layout": "compact",
+    "vendor_name": "Konkan Coastal Logistics",
+    "vendor_gstin": "27ZZCFK2290M1ZZ",
+    "buyer_name": "Tamarind Loop Design Studio LLP",
+    "buyer_gstin": "27ZZTFT9034G1ZI",
+    "invoice_number": "KCL/2026/144",
+    "invoice_date": "2026-12-08",
+    "place_of_supply": "27",
+    "hsn_codes": [
+      "996812"
+    ],
+    "line_items": [
+      {
+        "description": "Courier Pune to Mumbai parcels",
+        "hsn": "996812",
+        "quantity": 5,
+        "rate": 160.0,
+        "amount": 800.0
+      },
+      {
+        "description": "Sample box pickup and drop",
+        "hsn": "996812",
+        "quantity": 1,
+        "rate": 650.0,
+        "amount": 650.0
+      },
+      {
+        "description": "Express document delivery",
+        "hsn": "996812",
+        "quantity": 2,
+        "rate": 95.0,
+        "amount": 190.0
+      }
+    ],
+    "taxable_value": 1640.0,
+    "cgst_amount": 147.6,
+    "cgst_rates": [
+      9.0
+    ],
+    "sgst_amount": 147.6,
+    "sgst_rates": [
+      9.0
+    ],
+    "igst_amount": 0.0,
+    "igst_rates": [],
+    "round_off": -0.2,
+    "total": 1935.0,
+    "errors": [],
+    "expected_issues": []
+  },
+  {
+    "file": "27_pinecrest_PSL-INV-2347.pdf",
+    "layout": "services",
+    "vendor_name": "Pinecrest Software Labs Pvt Ltd",
+    "vendor_gstin": "36ZZKCP4470B1ZE",
+    "buyer_name": "Tamarind Loop Design Studio LLP",
+    "buyer_gstin": "27ZZTFT9034G1ZI",
+    "invoice_number": "PSL/INV/2347",
+    "invoice_date": "2026-12-09",
+    "place_of_supply": "27",
+    "hsn_codes": [
+      "998314"
+    ],
+    "line_items": [
+      {
+        "description": "Implementation support hours",
+        "hsn": "998314",
+        "quantity": 5,
+        "rate": 2200.0,
+        "amount": 11000.0
+      }
+    ],
+    "taxable_value": 11000.0,
+    "cgst_amount": 0.0,
+    "cgst_rates": [],
+    "sgst_amount": 0.0,
+    "sgst_rates": [],
+    "igst_amount": 1980.0,
+    "igst_rates": [
+      18.0
+    ],
+    "round_off": 0.0,
+    "total": 12980.0,
+    "errors": [],
+    "expected_issues": []
+  },
+  {
+    "file": "28_godavari_GE-1043-26-27_resent.pdf",
+    "layout": "classic",
+    "vendor_name": "Godavari Electricals",
+    "vendor_gstin": "27ZZMFG7721E1Z8",
+    "buyer_name": "Tamarind Loop Design Studio LLP",
+    "buyer_gstin": "27ZZTFT9034G1ZI",
+    "invoice_number": "GE/1043/26-27",
+    "invoice_date": "2026-11-18",
+    "place_of_supply": "27",
+    "hsn_codes": [
+      "8536"
+    ],
+    "line_items": [
+      {
+        "description": "MCB 32A double pole",
+        "hsn": "8536",
+        "quantity": 3,
+        "rate": 415.0,
+        "amount": 1245.0
+      },
+      {
+        "description": "Modular switch 6A",
+        "hsn": "8536",
+        "quantity": 30,
+        "rate": 68.0,
+        "amount": 2040.0
+      }
+    ],
+    "taxable_value": 3285.0,
+    "cgst_amount": 295.65,
+    "cgst_rates": [
+      9.0
+    ],
+    "sgst_amount": 295.65,
+    "sgst_rates": [
+      9.0
+    ],
+    "igst_amount": 0.0,
+    "igst_rates": [],
+    "round_off": -0.3,
+    "total": 3876.0,
+    "errors": [
+      "duplicate"
+    ],
+    "expected_issues": [
+      "duplicate"
+    ]
+  },
+  {
+    "file": "29_gulmohar_GDC-2026-1207.pdf",
+    "layout": "services",
+    "vendor_name": "Gulmohar Desk Coworking LLP",
+    "vendor_gstin": "27ZZJFG1956T1ZF",
+    "buyer_name": "Tamarind Loop Design Studio LLP",
+    "buyer_gstin": "27ZZTFT9034G1ZI",
+    "invoice_number": "GDC-2026-1207",
+    "invoice_date": "2026-12-11",
+    "place_of_supply": "27",
+    "hsn_codes": [
+      "997212"
+    ],
+    "line_items": [
+      {
+        "description": "Dedicated desks x 4",
+        "hsn": "997212",
+        "quantity": null,
+        "rate": null,
+        "amount": 34000.0
+      },
+      {
+        "description": "Meeting room hours",
+        "hsn": "997212",
+        "quantity": 10,
+        "rate": 750.0,
+        "amount": 7500.0
+      }
+    ],
+    "taxable_value": 41500.0,
+    "cgst_amount": 3735.0,
+    "cgst_rates": [
+      9.0
+    ],
+    "sgst_amount": 3735.0,
+    "sgst_rates": [
+      9.0
+    ],
+    "igst_amount": 0.0,
+    "igst_rates": [],
+    "round_off": 0.0,
+    "total": 48970.0,
+    "errors": [],
+    "expected_issues": []
+  },
+  {
+    "file": "30_saffronfield_SFW-26-0071.pdf",
+    "layout": "classic",
+    "vendor_name": "Saffronfield Furniture Works",
+    "vendor_gstin": "08ZZNFS3385P1Z4",
+    "buyer_name": "Tamarind Loop Design Studio LLP",
+    "buyer_gstin": "27ZZTFT9034G1ZI",
+    "invoice_number": "SFW-26-0071",
+    "invoice_date": "2026-12-14",
+    "place_of_supply": "27",
+    "hsn_codes": [
+      "9403"
+    ],
+    "line_items": [
+      {
+        "description": "Open bookshelf 5 tier",
+        "hsn": "9403",
+        "quantity": 2,
+        "rate": 9200.0,
+        "amount": 18400.0
+      }
+    ],
+    "taxable_value": 18400.0,
+    "cgst_amount": 0.0,
+    "cgst_rates": [],
+    "sgst_amount": 0.0,
+    "sgst_rates": [],
+    "igst_amount": 3312.0,
+    "igst_rates": [
+      18.0
+    ],
+    "round_off": 0.0,
+    "total": 21712.0,
+    "errors": [],
+    "expected_issues": []
+  }
+]

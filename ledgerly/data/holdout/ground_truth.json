@@ -1,0 +1,273 @@
+[
+  {
+    "file": "h01_pinecrest_PSL-INV-2399.pdf",
+    "layout": "holdout",
+    "vendor_name": "Pinecrest Software Labs Pvt Ltd",
+    "vendor_gstin": "36ZZKCP4470B1ZE",
+    "buyer_name": "Tamarind Loop Design Studio LLP",
+    "buyer_gstin": "27ZZTFT9034G1ZI",
+    "invoice_number": "PSL/INV/2399",
+    "invoice_date": "2026-12-01",
+    "place_of_supply": "27",
+    "hsn_codes": [
+      "998314"
+    ],
+    "line_items": [
+      {
+        "description": "Implementation support hours",
+        "hsn": "998314",
+        "quantity": 7,
+        "rate": 2200.0,
+        "amount": 15400.0
+      },
+      {
+        "description": "Design review tool licence (5 seats)",
+        "hsn": "998314",
+        "quantity": 6,
+        "rate": 54000.0,
+        "amount": 291600.0
+      }
+    ],
+    "taxable_value": 307000.0,
+    "cgst_amount": 0.0,
+    "cgst_rates": [],
+    "sgst_amount": 0.0,
+    "sgst_rates": [],
+    "igst_amount": 55260.0,
+    "igst_rates": [
+      18.0
+    ],
+    "round_off": 0.0,
+    "total": 362260.0,
+    "errors": [],
+    "expected_issues": []
+  },
+  {
+    "file": "h02_bluejay_BJ-1158.pdf",
+    "layout": "holdout",
+    "vendor_name": "Bluejay Studio Lighting Co",
+    "vendor_gstin": "07ZZGFB3047H1ZK",
+    "buyer_name": "Tamarind Loop Design Studio LLP",
+    "buyer_gstin": "27ZZTFT9034G1ZI",
+    "invoice_number": "BJ/1158",
+    "invoice_date": "2026-12-02",
+    "place_of_supply": "27",
+    "hsn_codes": [
+      "9405",
+      "9620"
+    ],
+    "line_items": [
+      {
+        "description": "Track spotlight 12W",
+        "hsn": "9405",
+        "quantity": 12,
+        "rate": 1380.0,
+        "amount": 14904.0
+      },
+      {
+        "description": "Light stand 2.4 m",
+        "hsn": "9620",
+        "quantity": 1,
+        "rate": 1890.0,
+        "amount": 1701.0
+      },
+      {
+        "description": "LED panel light 40W",
+        "hsn": "9405",
+        "quantity": 2,
+        "rate": 2150.0,
+        "amount": 4085.0
+      }
+    ],
+    "taxable_value": 20690.0,
+    "cgst_amount": 0.0,
+    "cgst_rates": [],
+    "sgst_amount": 0.0,
+    "sgst_rates": [],
+    "igst_amount": 3724.2,
+    "igst_rates": [
+      18.0
+    ],
+    "round_off": 0.0,
+    "total": 24414.2,
+    "errors": [],
+    "expected_issues": []
+  },
+  {
+    "file": "h03_narmada_NTS-0990.pdf",
+    "layout": "holdout",
+    "vendor_name": "Narmada Tile & Stone Traders",
+    "vendor_gstin": "24ZZEFN5173D1ZF",
+    "buyer_name": "Tamarind Loop Design Studio LLP",
+    "buyer_gstin": "27ZZTFT9034G1ZI",
+    "invoice_number": "NTS-0990",
+    "invoice_date": "2026-12-03",
+    "place_of_supply": "27",
+    "hsn_codes": [
+      "6907"
+    ],
+    "line_items": [
+      {
+        "description": "Vitrified tiles 600x600 mm",
+        "hsn": "6907",
+        "quantity": 15,
+        "rate": 1180.0,
+        "amount": 15930.0
+      }
+    ],
+    "taxable_value": 15930.0,
+    "cgst_amount": 0.0,
+    "cgst_rates": [],
+    "sgst_amount": 0.0,
+    "sgst_rates": [],
+    "igst_amount": 2867.4,
+    "igst_rates": [
+      18.0
+    ],
+    "round_off": -0.4,
+    "total": 19797.0,
+    "errors": [
+      "wrong_total"
+    ],
+    "expected_issues": [
+      "total"
+    ]
+  },
+  {
+    "file": "h04_indrayani_IOS-26-27-0131.pdf",
+    "layout": "holdout",
+    "vendor_name": "Indrayani Office Supplies",
+    "vendor_gstin": "27ZZDPI6408R1Z5",
+    "buyer_name": "Tamarind Loop Design Studio LLP",
+    "buyer_gstin": "27ZZTFT9034G1ZI",
+    "invoice_number": "IOS/26-27/0131",
+    "invoice_date": "2026-12-07",
+    "place_of_supply": "27",
+    "hsn_codes": [
+      "4820",
+      "9608"
+    ],
+    "line_items": [
+      {
+        "description": "Recycled notepads A5",
+        "hsn": "4820",
+        "quantity": 55,
+        "rate": 45.0,
+        "amount": 2475.0
+      },
+      {
+        "description": "Whiteboard markers (box of 10)",
+        "hsn": "9608",
+        "quantity": 3,
+        "rate": 320.0,
+        "amount": 912.0
+      }
+    ],
+    "taxable_value": 3387.0,
+    "cgst_amount": 143.96,
+    "cgst_rates": [
+      2.5,
+      9.0
+    ],
+    "sgst_amount": 143.96,
+    "sgst_rates": [
+      2.5,
+      9.0
+    ],
+    "igst_amount": 0.0,
+    "igst_rates": [],
+    "round_off": 0.0,
+    "total": 3674.92,
+    "errors": [],
+    "expected_issues": []
+  },
+  {
+    "file": "h05_malabar_MSP-26-27-503.pdf",
+    "layout": "holdout",
+    "vendor_name": "Malabar Spice Pantry",
+    "vendor_gstin": "32ZZLFM2638W1ZD",
+    "buyer_name": "Tamarind Loop Design Studio LLP",
+    "buyer_gstin": "27ZZTFT9034G1ZI",
+    "invoice_number": "MSP/26-27/503",
+    "invoice_date": "2026-12-10",
+    "place_of_supply": "27",
+    "hsn_codes": [
+      "0901",
+      "0908"
+    ],
+    "line_items": [
+      {
+        "description": "Filter coffee powder 1 kg",
+        "hsn": "0901",
+        "quantity": 4,
+        "rate": 690.0,
+        "amount": 2622.0
+      },
+      {
+        "description": "Green cardamom 500 g",
+        "hsn": "0908",
+        "quantity": 2,
+        "rate": 1450.0,
+        "amount": 2755.0
+      }
+    ],
+    "taxable_value": 5377.0,
+    "cgst_amount": 0.0,
+    "cgst_rates": [],
+    "sgst_amount": 0.0,
+    "sgst_rates": [],
+    "igst_amount": 268.85,
+    "igst_rates": [
+      5.0
+    ],
+    "round_off": 0.15,
+    "total": 5646.0,
+    "errors": [],
+    "expected_issues": []
+  },
+  {
+    "file": "h06_konkan_KCL-2026-152.pdf",
+    "layout": "holdout",
+    "vendor_name": "Konkan Coastal Logistics",
+    "vendor_gstin": "27ZZCFK2290M1ZZ",
+    "buyer_name": "Tamarind Loop Design Studio LLP",
+    "buyer_gstin": "27ZZTFT9034G1ZI",
+    "invoice_number": "KCL/2026/152",
+    "invoice_date": "2026-12-12",
+    "place_of_supply": "27",
+    "hsn_codes": [
+      "996812"
+    ],
+    "line_items": [
+      {
+        "description": "Express document delivery",
+        "hsn": "996812",
+        "quantity": 5,
+        "rate": 95.0,
+        "amount": 451.25
+      },
+      {
+        "description": "Courier Pune to Mumbai parcels",
+        "hsn": "996812",
+        "quantity": 11,
+        "rate": 160.0,
+        "amount": 1672.0
+      }
+    ],
+    "taxable_value": 2123.25,
+    "cgst_amount": 191.09,
+    "cgst_rates": [
+      9.0
+    ],
+    "sgst_amount": 191.09,
+    "sgst_rates": [
+      9.0
+    ],
+    "igst_amount": 0.0,
+    "igst_rates": [],
+    "round_off": -0.43,
+    "total": 2505.0,
+    "errors": [],
+    "expected_issues": []
+  }
+]
